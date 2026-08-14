@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [{"command": "python3 hooks/dispatch.py cursor:beforeSubmitPrompt", "timeout": 30}],
+    "sessionStart": [{"command": "python3 hooks/dispatch.py cursor:sessionStart", "timeout": 30}],
+    "afterAgentResponse": [{"command": "python3 hooks/dispatch.py cursor:afterAgentResponse", "timeout": 15}],
+    "stop": [{"command": "python3 hooks/dispatch.py cursor:stop", "timeout": 120}],
+    "sessionEnd": [{"command": "python3 hooks/dispatch.py cursor:sessionEnd", "timeout": 20}]
+  }
+}

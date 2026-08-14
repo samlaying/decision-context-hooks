@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json.schemastore.org/codex-hooks.json",
+  "hooks": {
+    "SessionStart": [{"hooks": [{"type": "command", "command": "python3 hooks/dispatch.py codex:SessionStart", "timeout": 30}]}],
+    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "python3 hooks/dispatch.py codex:UserPromptSubmit", "timeout": 30}]}],
+    "Stop": [{"hooks": [{"type": "command", "command": "python3 hooks/dispatch.py codex:Stop", "timeout": 120}]}]
+  }
+}

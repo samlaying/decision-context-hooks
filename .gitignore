@@ -1,0 +1,4 @@
+__pycache__/
+.decision-hooks/
+docs/decisions.md
+.DS_Store
